@@ -1,0 +1,30 @@
+﻿@TodoApi_HostAddress = https://localhost:7082
+
+
+GET {{TodoApi_HostAddress}}/todoitems
+
+###
+
+GET {{TodoApi_HostAddress}}/todoitems/complete
+
+###
+
+@id=2
+GET {{TodoApi_HostAddress}}/todoitems/{{id}}
+
+###
+
+GET {{TodoApi_HostAddress}}/todoitems
+
+###
+
+POST {{TodoApi_HostAddress}}/todoitems
+Content-Type: application/json
+
+{
+  "name":"walk dog",
+  "isComplete":true
+}
+
+###
+
